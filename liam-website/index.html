@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="ליאם פיתוח ואחזקה - שיפוצים, תחזוקה וכל עבודות הגמר במקום אחד">
+    <meta name="keywords" content="שיפוצים, תחזוקה, עבודות גמר, בנייה, שיפוץ">
+    <title>ליאם פיתוח ואחזקה | שיפוצים ותחזוקה מקצועית</title>
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <a href="#hero" class="skip-to-content">דלג לתוכן הראשי</a>
+        <!-- Accessibility Widget -->
+    <div id="accessibility-widget" class="accessibility-widget">
+        <button class="accessibility-toggle" aria-label="פתח תפריט נגישות" title="נגישות">
+            <i class="fas fa-universal-access"></i>
+        </button>
+        <div class="accessibility-panel" aria-hidden="true">
+            <h3>התאמות נגישות</h3>
+            <div class="accessibility-controls">
+                <button onclick="adjustFontSize(1)" aria-label="הגדל טקסט">
+                    <i class="fas fa-search-plus"></i> הגדל טקסט
+                </button>
+                <button onclick="adjustFontSize(-1)" aria-label="הקטן טקסט">
+                    <i class="fas fa-search-minus"></i> הקטן טקסט
+                </button>
+                <button onclick="adjustFontSize(0)" aria-label="אפס גודל טקסט">
+                    <i class="fas fa-font"></i> טקסט רגיל
+                </button>
+                <button onclick="toggleHighContrast()" aria-label="ניגודיות גבוהה">
+                    <i class="fas fa-adjust"></i> ניגודיות גבוהה
+                </button>
+                <button onclick="toggleGrayscale()" aria-label="גווני אפור">
+                    <i class="fas fa-palette"></i> גווני אפור
+                </button>
+                <button onclick="toggleUnderlineLinks()" aria-label="הדגש קישורים">
+                    <i class="fas fa-underline"></i> הדגש קישורים
+                </button>
+                <button onclick="toggleReadableFont()" aria-label="גופן קריא">
+                    <i class="fas fa-text-height"></i> גופן קריא
+                </button>
+                <button onclick="resetAccessibility()" aria-label="אפס הכל">
+                    <i class="fas fa-undo"></i> אפס הכל
+                </button>
+            </div>
+            <div class="accessibility-footer">
+                <p>האתר עומד בתקן נגישות WCAG 2.1 ברמה AA</p>
+                <a href="#" onclick="openAccessibilityStatement()">הצהרת נגישות</a>
+            </div>
+        </div>
+    </div>
+    <!-- Top Bar with Logo -->
+    <header class="top-header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo-area">
+                    <img src="images/logo.png" alt="ליאם פיתוח ואחזקה" class="logo-image">  
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero" tabindex="-1">
+        <!-- HERO BACKGROUND IMAGE: Replace with your construction site image -->
+        <div class="hero-bg-image"></div>
+        <div class="hero-overlay"></div>
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">ליאם פיתוח ואחזקות</h1>
+                <p class="hero-subtitle">שיפוצים, תחזוקה וכל עבודות הגמר במקום אחד</p>
+                <button class="cta-button" onclick="scrollToContact()">
+                    <i class="fas fa-phone"></i>
+                    <span>לשיחת ייעוץ</span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Question Section -->
+    <section class="main-question">
+        <div class="container">
+            <h2>מחפשים קבלן אמין, מקצועי ומענה לעבודות גמר, שיפוצים ותחזוקה?</h2>
+            <p class="highlight-answer">הגעתם למקום הנכון.</p>
+            
+            <div class="description-text">
+                <p>אנו מתמחים בעבודות גמר ושיפוצים העונים לסטנדרט איכותי וגבוה בתעשיה, מפעלים, בתים פרטיים, מוסדות ועסקים. תוך שימוש באמצעים טכנולוגים מתקדמים ובינה מלאכותית אנו נמצא פתרון וביצוע העונה לכל פרוייקט ודרישה של הלקוח.</p>
+                <p>בפרוייקטים אנו משתמשים בחומרים עם מפרט מחמיר ותקן גבוה המתאים לאקלים בארצנו וכך אנו מספקים סטנדרטים גבוהים ואיכותיים מעל השוק</p>
+                <!-- <p>אנו נמצא תוך שימוש באמצעים טכנולוגים מתקדמים ובינה מלאכותית פתרון וביצוע העונה לכל פרוייקט ודרישה של הלקוח.</p> -->
+                <!-- <p>בפרוייקטים אנו משתמשים בחומרים עם מפרט מחמיר וסטנדרט גבוה המתאים לאקלים בארצנו וכך אנו מספקים סטנדרטים גבוהים ואיכותיים מעל השוק.</p> -->
+            </div>
+            
+            <!-- Contact Form -->
+            <!-- <div class="inline-form">
+                <h3>השאירו פרטים לקבלת ייעוץ והצעת מחיר ללא עלות</h3>
+                <form id="mainContactForm" class="contact-form-inline">
+                    <div class="form-row">
+                        <input type="text" id="fullName" placeholder="שם מלא" required aria-label="שם מלא">
+                        <input type="tel" id="phoneNumber" placeholder="מס׳ טלפון" required aria-label="מס׳ טלפון">
+                        <button type="submit">נשמח לקחת חלק בשינוי שאתם מתכננים.</button>
+                    </div>
+                </form>
+            </div> -->
+        </div>
+    </section>
+
+
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <h2 class="section-title">השירותים שלנו</h2>
+            <p class="section-subtitle"></p>
+            <div class="services-grid">
+                <div class="service-item">
+                    <i class="fas fa-paint-roller"></i>
+                    <h3>שפכטל, צבע, טיח ושליכט</h3>
+                </div>
+                <div class="service-item">
+                    <i class="fas fa-hard-hat"></i>
+                    <h3>עבודות גבס ועיצובים דקורטיביים</h3>
+                </div>
+                <div class="service-item">
+                    <i class="fas fa-building"></i>
+                    <h3>תחזוקה שוטפת למוסדות ולחינוך</h3>
+                </div>
+                <div class="service-item">
+                    <i class="fas fa-wrench"></i>
+                    <h3>אינסטלציה, ריצוף וחיפוי קרמיקה</h3>
+                </div>
+                <div class="service-item">
+                    <i class="fas fa-bolt"></i>
+                    <h3>הכנה לארונות תקשורת וחשמל</h3>
+                </div>
+                <div class="service-item">
+                    <i class="fas fa-home"></i>
+                    <h3>שיפוצים כלליים ומיקרואמבטיים</h3>
+                </div>
+                <div class="service-item">
+                    <i class="fas fa-server"></i>
+                    <h3>רצפה צפה לחדרי תקשורת ובקרה</h3>
+                </div>
+                <div class="service-item">
+                    <i class="fas fa-leaf"></i>
+                    <h3>עבודות גינון הכוללות ניקיון והקמת גינות</h3>
+                </div>
+                <div class="service-item">
+                    <i class="fas fa-network-wired"></i>
+                    <h3>תשתיות לסיבים אופטים</h3>
+                </div>
+                <div class="service-item">
+                    <i class="fas fa-digging"></i>
+                    <h3>חפירה והטמעה של שוחות תקשורת וסיבים</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+        <div class="container">
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <h3>עמידה בלוחות זמנים</h3>
+                    <p>אנו נצמדים ללו״ז שנקבע מראש ונותנים אחריות מלאה על כל פרויקט.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-medal"></i>
+                    </div>
+                    <h3>סטנדרטים גבוהים</h3>
+                    <p>שימוש בחומרים בעלי תקן מחמיר וטכנולוגיות מתקדמות.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3>רמת ביצוע גבוהה</h3>
+                    <p>ניסיון עם פרויקטים מורכבים בתעשייה ובמגזר הציבורי.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-handshake"></i>
+                    </div>
+                    <h3>ליווי צמוד ושקיפות מלאה</h3>
+                    <p>אני, ליאם, מלווה את הפרויקט לכל אורכו ודואג שתהיו שותפים בכל שלב.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Liam Section with Image -->
+    <section class="about-liam">
+        <div class="container">
+            <div class="about-liam-content">
+                <!-- LIAM'S PHOTO: Replace with actual photo of Liam -->
+                <div class="liam-image">
+                    <img src="images/liam-photo.jpg" alt="ליאם">
+                </div>
+                <div class="about-text">
+                    <h2>אז מי אנחנו?</h2>
+                    <p>אני ליאם, בן 25, לוחם לשעבר עם חזון בענף השיפוצים. בעבר עבדתי באוסטרליה בהקמת חוות חקלאיות וכפרי נופש וחזרתי ארצה ב-7 לאוקטובר עם החלטה - את הידע שלי בבנייה אטמיע בארץ ישראל. הקמתי את ליאם פיתוח ותשתיות מתוך רצון אמיתי לבנות ולהיבנות.</p>
+                    <p>אנחנו משלבים ניסיון מעשי עם תודעת שירות גבוהה וחומרים עם מפרטים טכניים גבוהים ותקנים מחמירים בתעשייה ובבניה הפרטית, מתוך רצון ליצור עולם בנייה ושיפוץ איכותי, ישר ונעים יותר.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery">
+        <div class="container">
+            <h2 class="section-title">הפרויקטים שלנו</h2>
+            <div class="gallery-grid">
+                <!-- GALLERY IMAGES: Replace these with your actual project photos -->
+                <div class="gallery-item">
+                    <img src="images/project-1.jpg" alt="פרויקט 1">
+                        <div class="gallery-overlay">
+                            <h4>חפירת שוחות </h4>
+                            <p>חפירת שוחות ותעלות לסיבים אופטיים ותשתיות  </p>
+                        </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="images/project-2.jpg" alt="פרויקט 2">
+                        <div class="gallery-overlay">
+                            <h4>יציקת קלונסאות </h4>
+                            <p>יציקת בטון וקלונסאות</p>
+                        </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="images/project-3.jpg" alt="פרויקט 3">
+                        <div class="gallery-overlay">
+                            <h4>בניית האנגר </h4>
+                            <p>בניית האנגר לאחסנת כלי משק </p>
+                        </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="images/project-4.jpg" alt="פרויקט 4">
+                        <div class="gallery-overlay">
+                            <h4>שיקום קיר  </h4>
+                            <p>תהליך מלא הכולל טיח , באגר, פריימר ושליכט</p>
+                        </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="images/project-5.jpg" alt="פרויקט 5">
+                        <div class="gallery-overlay">
+                            <h4>עבודות עץ</h4>
+                            <p>מגוון עבודות כגון: גדרות חוץ, פרגולות, שערי כניסה, רהיטים ועוד...</p>
+                        </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="images/project-6.jpg" alt="פרויקט 6">
+                        <div class="gallery-overlay">
+                            <h4>גמרים</h4>
+                            <p>כלל עבודות הגמרים, החלקות לקירות, תקרות אקוסטיות, ריצוף וגבס</p>
+                        </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="images/project-7.jpg" alt="פרויקט 7">
+                        <div class="gallery-overlay">
+                            <h4>הקמת ארון תקשורת </h4>
+                            <p>תהליך מלא הכולל חפירת תעלות, התקנת כבלים וארון תקשורת</p>
+                        </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="images/project-8.jpg" alt="פרויקט 8">
+                        <div class="gallery-overlay">
+                            <h4>עבודות גינון</h4>
+                            <p>כלל עבודות הגינון, ניקיון, גיזום ושתילה
+
+                            </p>
+                        </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Benefits Icons Section -->
+    <section class="benefits-icons">
+        <div class="container">
+            <div class="benefits-grid">
+                <div class="benefit-item">
+                    <i class="fas fa-award"></i>
+                    <h4>רמת ביצוע גבוהה</h4>
+                    <p>ניסיון עם פרוייקטים מורכבים בתעשייה ובמגזר הציבורי</p>
+                </div>
+                <div class="benefit-item">
+                    <i class="fas fa-file-contract"></i>
+                    <h4>ליווי צמוד ושקיפות מלאה </h4>
+                    <p>אני, ליאם, מלווה את הפרוייקט לכל אורכו ודואג שתהיו שותפים בכל שלב</p>
+                </div>
+                <div class="benefit-item">
+                    <i class="fas fa-clock"></i>
+                    <h4>עמידה בלוחות זמנים</h4>
+                    <p>אנו נצמדים ללו''ז שנקבע מראש ונותנים אחריות מלאה על כל פרוייקט</p>
+                </div>
+                <div class="benefit-item">
+                    <i class="fas fa-users"></i>
+                    <h4>סטנדרטים גבוהים</h4>
+                    <p>שימוש בחומרים בעלי תקן מחמיר וטכנולוגיות מתקדמות</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+<!-- Customer Reviews Section -->
+<section class="reviews-section">
+    <div class="container">
+        <h2 class="section-title">מה הלקוחות שלנו אומרים</h2>
+        
+        <!-- WhatsApp Reviews Only -->
+        <div class="whatsapp-reviews">
+            <div class="whatsapp-container">
+                <button class="scroll-btn scroll-left" onclick="scrollReviews('left')">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+                
+                <div class="whatsapp-scroll" id="reviewsScroll">
+                    <img src="images/review-whatsapp-1.jpg" alt="ביקורת 1" class="whatsapp-img" onclick="openReviewModal(this)">
+                    <img src="images/review-whatsapp-2.jpg" alt="ביקורת 2" class="whatsapp-img" onclick="openReviewModal(this)">
+                    <img src="images/review-whatsapp-3.jpg" alt="ביקורת 3" class="whatsapp-img" onclick="openReviewModal(this)">
+                    <img src="images/review-whatsapp-4.jpg" alt="ביקורת 4" class="whatsapp-img" onclick="openReviewModal(this)">
+                    <img src="images/review-whatsapp-5.jpg" alt="ביקורת 5" class="whatsapp-img" onclick="openReviewModal(this)">
+                    <!-- <img src="images/review-whatsapp-6.jpg" alt="ביקורת 6" class="whatsapp-img" onclick="openReviewModal(this)">
+                    <img src="images/review-whatsapp-7.jpg" alt="ביקורת 7" class="whatsapp-img" onclick="openReviewModal(this)">
+                    <img src="images/review-whatsapp-8.jpg" alt="ביקורת 8" class="whatsapp-img" onclick="openReviewModal(this)"> -->
+                </div>
+                
+                <button class="scroll-btn scroll-right" onclick="scrollReviews('right')">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Review Image Modal -->
+<div id="reviewModal" class="review-modal" onclick="closeReviewModal()">
+    <span class="close-modal">&times;</span>
+    <img class="modal-content" id="modalImage">
+</div>
+
+    <!-- Review Image Modal -->
+    <div id="reviewModal" class="review-modal" onclick="closeReviewModal()">
+        <span class="close-modal">&times;</span>
+        <img class="modal-content" id="modalImage">
+    </div>
+
+    <!-- Final CTA Section -->
+    <section class="final-cta">
+        <div class="container">
+            <h2>נשמח לשמוע על הפרויקט הבא שלכם</h2>
+            <p>ייעוץ ראשוני והצעת מחיר ללא עלות</p>
+            <button class="cta-button-large" onclick="scrollToContact()">
+                <i class="fas fa-phone"></i>
+                <span>לשיחת ייעוץ</span>
+            </button>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2>צור קשר</h2>
+            <div class="contact-grid">
+                <div class="contact-form-wrapper">
+                    <form id="finalContactForm" class="contact-form">
+                        <input type="text" id="contactName" placeholder="שם מלא" required aria-label="שם מלא">
+                        <input type="tel" id="contactPhone" placeholder="טלפון" required aria-label="טלפון">
+                        <input type="email" id="contactEmail" placeholder="אימייל (אופציונלי)" aria-label="אימייל">
+                        <textarea id="contactMessage" rows="5" placeholder="ספרו לנו על הפרויקט..." aria-label="ספרו לנו על הפרויקט..."></textarea>
+                        <button type="submit">שלח הודעה</button>
+                    </form>
+                </div>
+                <div class="contact-info">
+                    <div class="info-item">
+                        <i class="fas fa-phone"></i>
+                        <a href="tel:054-6461638">054-6461638</a>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-envelope"></i>
+                        <a href="mailto:liam.pt.israel@gmail.com">liam.pt.israel@gmail.com</a>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>זמין בכל רחבי הארץ</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 ליאם פיתוח ואחזקה | כל הזכויות שמורות</p>
+            <p class="footer-phone">054-6461638</p>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
